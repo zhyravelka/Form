@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nestle Sign Up Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <form class="signup-form">
+            <h1>Sign Up to get more <br> Updates</h1>
+            
+            <div class="form-section">
+                <h3>Contact <br>Information</h3>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullname" >Full name <span>*</span></label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Your full name" required>
+                        <span class="error-message">Please enter correct datas</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail <span>*</span></label>
+                        <input type="email" id="email" name="email" placeholder="Your e-mail" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone number <span>*</span></label>
+                    <input type="tel" id="phone" name="phone" placeholder="(123) _ _ _ - _ _ _" required>
+                </div>
+            </div>
+            
+            <div class="form-section">
+                <h3>Delivery <br> Information</h3>
+                
+                <div class="form-group">
+                    <label for="country">Country <span>*</span></label>
+                    <div class="select-wrapper">
+                        <input type="text" id="country" name="country" placeholder="Your country" required autocomplete="off">
+                        <div class="dropdown-list" id="countryDropdown">
+                            <div class="dropdown-item">Item 1</div>
+                            <div class="dropdown-item">Item 2</div>
+                            <div class="dropdown-item">Item 3</div>
+                            <div class="dropdown-item">Item 4</div>
+                            <div class="dropdown-item">Item 5</div>
+                        </div>
+                    </div>
+                    <span class="error-message">Please enter correct datas</span>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="city">City <span>*</span></label>
+                        <input type="text" id="city" name="city" placeholder="Your city" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="zipcode">Zip code <span>*</span></label>
+                        <input type="text" id="zipcode" name="zipcode" placeholder=" _ _ _ - _ _ _" required>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-section">
+                <h3>Preferences <br>Confirmation</h3>
+                
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="preferences" value="news">
+                        <span class="checkmark"></span>
+                        I want to receive news, advice and marketing offers from Nestle
+                    </label>
+                    
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="preferences" value="newsletter">
+                        <span class="checkmark"></span>
+                        I want to receive a newsletter about price changes
+                    </label>
+                    
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="preferences" value="personalization">
+                        <span class="checkmark"></span>
+                        I allow to use my data to personalize content and marketing activities
+                    </label>
+                </div>
+            </div>
+            
+            <button type="submit" class="submit-btn">Create a profile</button>
+        </form>
+    </div>
+</body>
+</html>
